@@ -1,0 +1,11 @@
+/home/hayuki/Documents/ZooBattle /src/ZooBattle.Domain/bin/Debug/net8.0/ZooBattle.Domain.deps.json
+/home/hayuki/Documents/ZooBattle /src/ZooBattle.Domain/bin/Debug/net8.0/ZooBattle.Domain.dll
+/home/hayuki/Documents/ZooBattle /src/ZooBattle.Domain/bin/Debug/net8.0/ZooBattle.Domain.pdb
+/home/hayuki/Documents/ZooBattle /src/ZooBattle.Domain/obj/Debug/net8.0/ZooBattle.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/hayuki/Documents/ZooBattle /src/ZooBattle.Domain/obj/Debug/net8.0/ZooBattle.Domain.AssemblyInfoInputs.cache
+/home/hayuki/Documents/ZooBattle /src/ZooBattle.Domain/obj/Debug/net8.0/ZooBattle.Domain.AssemblyInfo.cs
+/home/hayuki/Documents/ZooBattle /src/ZooBattle.Domain/obj/Debug/net8.0/ZooBattle.Domain.csproj.CoreCompileInputs.cache
+/home/hayuki/Documents/ZooBattle /src/ZooBattle.Domain/obj/Debug/net8.0/ZooBattle.Domain.dll
+/home/hayuki/Documents/ZooBattle /src/ZooBattle.Domain/obj/Debug/net8.0/refint/ZooBattle.Domain.dll
+/home/hayuki/Documents/ZooBattle /src/ZooBattle.Domain/obj/Debug/net8.0/ZooBattle.Domain.pdb
+/home/hayuki/Documents/ZooBattle /src/ZooBattle.Domain/obj/Debug/net8.0/ref/ZooBattle.Domain.dll

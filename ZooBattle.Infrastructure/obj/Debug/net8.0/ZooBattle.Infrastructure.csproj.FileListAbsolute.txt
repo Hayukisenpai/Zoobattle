@@ -1,0 +1,17 @@
+/home/hayuki/Documents/ZooBattle /src/ZooBattle.Infrastructure/bin/Debug/net8.0/ZooBattle.Infrastructure.deps.json
+/home/hayuki/Documents/ZooBattle /src/ZooBattle.Infrastructure/bin/Debug/net8.0/ZooBattle.Infrastructure.dll
+/home/hayuki/Documents/ZooBattle /src/ZooBattle.Infrastructure/bin/Debug/net8.0/ZooBattle.Infrastructure.pdb
+/home/hayuki/Documents/ZooBattle /src/ZooBattle.Infrastructure/bin/Debug/net8.0/ZooBattle.Application.dll
+/home/hayuki/Documents/ZooBattle /src/ZooBattle.Infrastructure/bin/Debug/net8.0/ZooBattle.Domain.dll
+/home/hayuki/Documents/ZooBattle /src/ZooBattle.Infrastructure/bin/Debug/net8.0/ZooBattle.Application.pdb
+/home/hayuki/Documents/ZooBattle /src/ZooBattle.Infrastructure/bin/Debug/net8.0/ZooBattle.Domain.pdb
+/home/hayuki/Documents/ZooBattle /src/ZooBattle.Infrastructure/obj/Debug/net8.0/ZooBattle.Infrastructure.csproj.AssemblyReference.cache
+/home/hayuki/Documents/ZooBattle /src/ZooBattle.Infrastructure/obj/Debug/net8.0/ZooBattle.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/hayuki/Documents/ZooBattle /src/ZooBattle.Infrastructure/obj/Debug/net8.0/ZooBattle.Infrastructure.AssemblyInfoInputs.cache
+/home/hayuki/Documents/ZooBattle /src/ZooBattle.Infrastructure/obj/Debug/net8.0/ZooBattle.Infrastructure.AssemblyInfo.cs
+/home/hayuki/Documents/ZooBattle /src/ZooBattle.Infrastructure/obj/Debug/net8.0/ZooBattle.Infrastructure.csproj.CoreCompileInputs.cache
+/home/hayuki/Documents/ZooBattle /src/ZooBattle.Infrastructure/obj/Debug/net8.0/ZooBattl.85C0FE4D.Up2Date
+/home/hayuki/Documents/ZooBattle /src/ZooBattle.Infrastructure/obj/Debug/net8.0/ZooBattle.Infrastructure.dll
+/home/hayuki/Documents/ZooBattle /src/ZooBattle.Infrastructure/obj/Debug/net8.0/refint/ZooBattle.Infrastructure.dll
+/home/hayuki/Documents/ZooBattle /src/ZooBattle.Infrastructure/obj/Debug/net8.0/ZooBattle.Infrastructure.pdb
+/home/hayuki/Documents/ZooBattle /src/ZooBattle.Infrastructure/obj/Debug/net8.0/ref/ZooBattle.Infrastructure.dll
