@@ -1,0 +1,32 @@
+[
+  {
+    "AnimalName": "Tê giác",
+    "LevelReached": 50,
+    "Won": true,
+    "PlayedAt": "2026-12-02T08:08:51.7756521+07:00"
+  },
+  {
+    "AnimalName": "Sư tử",
+    "LevelReached": 9,
+    "Won": false,
+    "PlayedAt": "2026-12-02T16:00:36.5857422+07:00"
+  },
+  {
+    "AnimalName": "Đại bàng",
+    "LevelReached": 9,
+    "Won": false,
+    "PlayedAt": "2026-12-02T16:00:20.437939+07:00"
+  },
+  {
+    "AnimalName": "Tê giác",
+    "LevelReached": 9,
+    "Won": false,
+    "PlayedAt": "2026-12-02T15:59:35.0564734+07:00"
+  },
+  {
+    "AnimalName": "Voi",
+    "LevelReached": 0,
+    "Won": false,
+    "PlayedAt": "2026-12-02T08:09:13.4097128+07:00"
+  }
+]

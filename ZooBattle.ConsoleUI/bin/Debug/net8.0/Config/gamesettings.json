@@ -1,0 +1,39 @@
+{
+  "MaxLevel": 50,
+  "StartingFoodEach": 2,
+  "DataFolder": "data",
+  "Monster": {
+    "BaseHp": 30, "HpPerLevel": 14,
+    "BaseAttack": 5, "AttackPerLevel": 1.8,
+    "BaseDefense": 2, "DefensePerLevel": 0.9,
+    "BaseSpeed": 4, "SpeedPerLevel": 0.7,
+    "BossEvery": 10, "BossMultiplier": 1.3
+  },
+  "Food": {
+    "MeatMaxHpBonus": 30, "MeatHeal": 30,
+    "FishAttackBonus": 3, "VegetableDefenseBonus": 3,
+    "FruitSpeedBonus": 2, "HoneyHealPercent": 50
+  },
+  "Reward": {
+    "HpPerWin": 12, "AttackPerWin": 2, "SpeedPerWin": 1,
+    "DefenseEveryNWins": 2, "HealPercentAfterWin": 30,
+    "FoodDropNormal": 2, "FoodDropBoss": 4
+  },
+  "Battle": {
+    "DodgePercentPerSpeedPoint": 2, "MaxDodgePercent": 20,
+    "BaseCritPercent": 5, "MaxCritPercent": 35, "CritMultiplier": 1.5,
+    "DefenseFactor": 0.5, "PierceDefenseFactor": 0.15
+  },
+  "Animals": [
+    { "Name": "Sư tử",       "Hp": 110, "Attack": 15, "Defense": 6,  "Speed": 8,  "SkillKey": "Heavy",     "SkillName": "Gầm vang" },
+    { "Name": "Hổ",          "Hp": 100, "Attack": 17, "Defense": 5,  "Speed": 10, "SkillKey": "Pierce",    "SkillName": "Vồ xé" },
+    { "Name": "Voi",         "Hp": 150, "Attack": 11, "Defense": 10, "Speed": 3,  "SkillKey": "Heal",      "SkillName": "Vòi phun hồi phục" },
+    { "Name": "Gấu",         "Hp": 130, "Attack": 14, "Defense": 8,  "Speed": 5,  "SkillKey": "Double",    "SkillName": "Tát gấu" },
+    { "Name": "Tê giác",     "Hp": 140, "Attack": 12, "Defense": 12, "Speed": 2,  "SkillKey": "Stun",      "SkillName": "Húc sừng" },
+    { "Name": "Cá sấu",      "Hp": 120, "Attack": 15, "Defense": 9,  "Speed": 4,  "SkillKey": "Lifesteal", "SkillName": "Cắn xé" },
+    { "Name": "Đại bàng",    "Hp": 85,  "Attack": 14, "Defense": 4,  "Speed": 13, "SkillKey": "Pierce",    "SkillName": "Lao xuống" },
+    { "Name": "Khỉ",         "Hp": 90,  "Attack": 12, "Defense": 5,  "Speed": 14, "SkillKey": "Double",    "SkillName": "Liên hoàn trảo" },
+    { "Name": "Sói",         "Hp": 105, "Attack": 15, "Defense": 6,  "Speed": 11, "SkillKey": "Lifesteal", "SkillName": "Cắn hút máu" },
+    { "Name": "Rắn hổ mang", "Hp": 95,  "Attack": 16, "Defense": 5,  "Speed": 9,  "SkillKey": "Stun",      "SkillName": "Phun nọc" }
+  ]
+}
