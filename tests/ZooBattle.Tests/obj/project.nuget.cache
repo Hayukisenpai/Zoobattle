@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "Et2T87istwE=",
+  "success": true,
+  "projectFilePath": "/home/hayuki/Documents/ZooBattle /tests/ZooBattle.Tests/ZooBattle.Tests.csproj",
+  "expectedPackageFiles": [
+    "/home/hayuki/.nuget/packages/microsoft.netcore.app.ref/8.0.34/microsoft.netcore.app.ref.8.0.34.nupkg.sha512",
+    "/home/hayuki/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.34/microsoft.aspnetcore.app.ref.8.0.34.nupkg.sha512",
+    "/home/hayuki/.nuget/packages/microsoft.netcore.app.host.linux-x64/8.0.34/microsoft.netcore.app.host.linux-x64.8.0.34.nupkg.sha512"
+  ],
+  "logs": []
+}
