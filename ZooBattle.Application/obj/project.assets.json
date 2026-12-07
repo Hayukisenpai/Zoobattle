@@ -1,0 +1,105 @@
+{
+  "version": 4,
+  "targets": {
+    "net8.0": {
+      "ZooBattle.Domain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/ZooBattle.Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/ZooBattle.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ZooBattle.Domain/1.0.0": {
+      "type": "project",
+      "path": "../ZooBattle.Domain/ZooBattle.Domain.csproj",
+      "msbuildProject": "../ZooBattle.Domain/ZooBattle.Domain.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "ZooBattle.Domain >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "/home/hayuki/.nuget/packages/": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "/home/hayuki/Documents/ZooBattle /src/ZooBattle.Application/ZooBattle.Application.csproj",
+      "projectName": "ZooBattle.Application",
+      "projectPath": "/home/hayuki/Documents/ZooBattle /src/ZooBattle.Application/ZooBattle.Application.csproj",
+      "packagesPath": "/home/hayuki/.nuget/packages/",
+      "outputPath": "/home/hayuki/Documents/ZooBattle /src/ZooBattle.Application/obj/",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "/home/hayuki/Documents/ZooBattle /nuget.config",
+        "/home/hayuki/.nuget/NuGet/NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "frameworks": {
+        "net8.0": {
+          "framework": "net8.0",
+          "targetAlias": "net8.0",
+          "projectReferences": {
+            "/home/hayuki/Documents/ZooBattle /src/ZooBattle.Domain/ZooBattle.Domain.csproj": {
+              "projectPath": "/home/hayuki/Documents/ZooBattle /src/ZooBattle.Domain/ZooBattle.Domain.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "10.0.400"
+    },
+    "frameworks": {
+      "net8.0": {
+        "framework": "net8.0",
+        "targetAlias": "net8.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "downloadDependencies": [
+          {
+            "name": "Microsoft.AspNetCore.App.Ref",
+            "version": "[8.0.34, 8.0.34]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Ref",
+            "version": "[8.0.34, 8.0.34]"
+          }
+        ],
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "/home/hayuki/.local/share/dotnetup/dotnet/sdk/10.0.404/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}
